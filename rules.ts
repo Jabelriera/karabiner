@@ -155,7 +155,17 @@ const rules: KarabinerRules[] = [
           modifiers: ["left_control"],
         },
       ],
-    }, 
+    },
+
+    h: {
+      description: "Command + Option + Shift + H",
+      to: [
+        {
+          key_code: "h",
+          modifiers: ["left_command", "left_option", "left_shift"],
+        },
+      ],
+    },
 
 
     // ---------------------------------------------------------------- //
@@ -383,6 +393,16 @@ const rules: KarabinerRules[] = [
           {
             key_code: "up_arrow",
             modifiers: ["left_control"],
+          },
+        ],
+      },
+
+      return_or_enter: {
+        description: "Control + Shift + Command + Ñ",
+        to: [
+          {
+            key_code: "semicolon",
+            modifiers: ["left_control", "left_shift", "left_command"],
           },
         ],
       },

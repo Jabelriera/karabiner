@@ -6,6 +6,7 @@
 | SPACEBAR  | Quick Action                | ⌘⌃ + P                  |
 | ←         | Previous Space              | ⌃ + ←                   |
 | →         | Next Space                  | ⌃ + →                   |
+| H         | Command + Option + Shift + H | ⌘⌥⇧ + H                |
 
 ## B → Brave/Browse
 | Key       | Description                 | Shortcut                |
@@ -67,6 +68,7 @@
 | Q + ←     | Previous Tab                | ⌃⇧ + Tab                |
 | Q + →     | Next Tab                    | ⌃ + Tab                 |
 | SPACEBAR  | Next Window                 | ⌃ + ↓                   |
+| ENTER     | Control + Shift + Command + Ñ | ⌃⇧⌘ + Ñ               |
 | S + →     | Next Space                  | ⌃⌥⌘ + P                 |
 | S + ←     | Previous Space              | ⌃⌥⌘ + O                 |
 | D + →     | Next Display                | ⌃⌥⌘ + I                 |
