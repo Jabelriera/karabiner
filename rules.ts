@@ -157,6 +157,26 @@ const rules: KarabinerRules[] = [
       ],
     },
 
+    f1: {
+      description: "Brightness Down",
+      to: [
+        {
+          shell_command:
+            'osascript -l JavaScript "$HOME/.config/karabiner/brightness.js" down',
+        },
+      ],
+    },
+
+    f2: {
+      description: "Brightness Up",
+      to: [
+        {
+          shell_command:
+            'osascript -l JavaScript "$HOME/.config/karabiner/brightness.js" up',
+        },
+      ],
+    },
+
     h: {
       description: "Command + Option + Shift + H",
       to: [
